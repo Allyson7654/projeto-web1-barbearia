@@ -5,80 +5,91 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Barbearia - Inicio</title>
-    <link rel="stylesheet" href="../css/inicio.css">
+    
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap"
         rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">
-            <h1> <span>Blackwood</span> Barbearia</h1>
+    <header class="absolute top-0 left-0 w-full z-50 text-lg md:text-2xl bg-black/60 border-b border-white/10 transition-all duration-300 hover:bg-black/70">       
+        <div class="max-w-7xl mx-auto px-6 py-3 flex flex-col md:flex-row md:justify-between items-center gap-2">
+            <h1 class="text-white text-2xl font-bold"> <span class="text-amber-500">Blackwood</span> Barbearia</h1>
+            <nav class="text-white flex-col hover:text-amber-500 transition duration-300">
+                <ul class="flex space-x-4 ">
+                    <li><a href="inicio.html">Início</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav>
-            <ul>
-                <li><a href="inicio.html">Início</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="contatos.html">Contatos</a></li>
-            </ul>
-        </nav>
     </header>
 
     <main>
 
-        <section class="Parte1">
-            <h2>Seu estilo.</h2>
-            <h2>Sua assinatura.</h2>
-            <p>Cortes e barbas executados com precisão de quem<br> entende que o detalhe é o que define o conjunto. </p>
-            <div class="Botões">
-                <a href="contatos.html" class="btn">AGENDAR HORÁRIO</a>
-                <a href="servicos.html" class="btn2">VER SERVIÇOS</a>
-            </div>
-        </section>
-
-        <section class="Parte2">
-            <div class="textos">
-                <h1>TRADIÇÃO E PERSONALIDADE</h1>
-                <h2>A Essência Blackwood</h2>
-                <p>Mais do que um corte, um ritual. Na Blackwood, a tradição<br>da barbearia clássica encontra um olhar
-                    contemporâneo<br>sobre o seu estilo.</p>
-                <p>Valorizamos o tempo, a conversa e o trabalho bem feito.<br>Da primeira passagem da tesoura ao último
-                    detalhe,<br>cada gesto é pensado para que saia na sua melhor <br>versão.</p>
-            </div>
-        </section>
-
-        <section class="Parte3">
-
-            <div class="container-section">
-
-                <div class="texto">
-                    <h1>O CUIDADO FAZ A DIFERENÇA</h1>
-                    <h2>Nossos Diferenciais</h2>
+        <section
+            style="background-image: url('../assets/Barbearia.jpg');"
+            class="bg-cover bg-no-repeat bg-center w-full text-white min-h-screen bg-taupe-600 flex flex-col items-left justify-center pt-24 p-8">
+            <div class="w-full max-w-7xl mx-auto px-6">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4">Seu estilo.</h2>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4">Sua assinatura.</h2>
+                <p class="p-1 text-sm md:text-base lg:text-lg max-w-md lg:max-w-xl text-stone-300 leading-relaxed mb-6">Cortes e barbas executados com precisão de quem<br> entende que o detalhe é o que define o conjunto. </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="contatos.html" class="inline-block bg-amber-500 text-white py-3 px-5 md:px-7 md:py-4 text-sm md:text-base rounded-md hover:bg-black/70 transition duration-300">AGENDAR HORÁRIO</a>
+                    <a href="servicos.html" class="inline-block bg-taupe-700 text-white py-3 px-5 md:px-7 md:py-4 text-sm md:text-base rounded-md hover:bg-black/70 transition duration-300">VER SERVIÇOS</a>
                 </div>
-                <div class="cards-container">
-                    <div class="Card">
-                        <span class="material-icons">content_cut</span>
-                        <h3>Tradição e Estilo</h3>
-                        <p>Unimos técnicas clássicas às tendências modernas para entregar o visual perfeito que você
+            </div>
+        </section>
+
+        <section 
+            style="background-image: url('../assets/Ambiente.jpg');"
+            class="min-h-screen w-full  bg-cover bg-no-repeat bg-center flex flex-col items-left justify-center px-4">
+             <div class="w-full max-w-7xl mx-auto px-6">    
+                <div class="bg-black/30 md:max-w-3xl lg:max-w-4xl flex flex-col border rounded-xl w-full shadow-lg shadow/20 p-4 md:p-8 lg:p-10 hover:bg-black/70 transition duration-300">
+                    <span class="material-icons text-amber-500">content_cut</span>
+                    <h1 class="text-white text-2xl md:text-3xl lg:text-4xl font-bold p-1 mb-2">TRADIÇÃO E PERSONALIDADE</h1>
+                    <h2 class="text-sm md:text-base lg:text-lg font-medium mb-4 text-amber-500">A Essência Blackwood</h2>
+                    <p class="text-white text-sm md:text-base lg:text-lg text-stone-300 leading-relaxed ">Mais do que um corte, um ritual. Na Blackwood, a tradição da barbearia clássica encontra um olhar
+                    contemporâneo sobre o seu estilo.</p>
+                    <p class="text-white text-sm md:text-base lg:text-lg text-stone-300 leading-relaxed ">Valorizamos o tempo, a conversa e o trabalho bem feito. Da primeira passagem da tesoura ao último
+                    detalhe,cada gesto é pensado para que saia na sua melhor versão.</p>
+                </div>
+            </div>
+        </section>
+
+        <section 
+            style="background-image: url('../assets/fundo.jpg');"
+            class="min-h-screen bg-cover bg-no-repeat bg-center p-6 items-center justify-center">
+            <div class="w-full max-w-7xl mx-auto px-6">  
+            
+                <div class="flex flex-col gap-6 p-6 w-full max-w-6xl mx-auto">
+                    <h1 class="text-white text-2xl font-bold">O CUIDADO FAZ A DIFERENÇA</h1>
+                    <h2 class="text-amber-500 ">Nossos Diferenciais</h2>
+                </div>
+                <div class="flex flex-col md:flex-row gap-2 w-full max-w-7xl mx-auto gap-6 lg:gap-8 p-6 md:p-8 ">
+                    <div class="flex-1 flex flex-col bg-black/30 border rounded-xl shadow-sm shadow/20 p-6 md:p-8 lg:p-10 hover:bg-black/70 transition duration-300 gap-6">
+                        <span class="material-icons text-amber-500">content_cut</span>
+                        <h3 class="text-white font-bold text-lg md:text-xl mb-2">Tradição e Estilo</h3>
+                        <p class="text-white text-sm md:text-base leading-relaxed">Unimos técnicas clássicas às tendências modernas para entregar o visual perfeito que você
                             procura.</p>
                     </div>
 
-                    <div class="Card">
-                        <span class="material-icons">sports_bar</span>
-                        <h3>Bar Completo</h3>
-                        <p>Desfrute de uma cerveja gelada por nossa conta enquanto aguarda ou realiza o seu atendimento.
+                    <div class="flex-1 flex flex-col bg-black/30 border rounded-xl shadow-sm shadow/20 p-6 md:p-8 lg:p-10 hover:bg-black/70 transition duration-300">
+                        <span class="material-icons text-amber-500">sports_bar</span>
+                        <h3 class="text-white font-bold text-lg md:text-xl mb-2">Bar Completo</h3>
+                        <p class="text-white text-sm md:text-base leading-relaxed">Desfrute de uma cerveja gelada por nossa conta enquanto aguarda ou realiza o seu atendimento.
                         </p>
                     </div>
 
-                    <div class="Card">
-                        <span class="material-icons">chair</span>
-                        <h3>Clube VIP</h3>
-                        <p>Conheça nossos planos de assinatura mensais e mantenha o cabelo e a barba sempre alinhados.
+                    <div class="flex-1 flex flex-col bg-black/30 border  rounded-xl shadow-sm shadow/20 p-6 md:p-8 lg:p-10 hover:bg-black/70 transition duration-300">
+                        <span class="material-icons text-amber-500">chair</span>
+                        <h3 class="text-white font-bold text-lg md:text-xl mb-2">Clube VIP</h3>
+                        <p class="text-white text-sm md:text-base leading-relaxed">Conheça nossos planos de assinatura mensais e mantenha o cabelo e a barba sempre alinhados.
                         </p>
 
                     </div>
@@ -88,7 +99,7 @@
 
     </main>
 
-    <footer>
+    <footer class=" bg-stone-900 text-amber-500 border-t border-white/10 px-6 py-3 transition-all duration-300 hover:bg-black/90 text-center">
         <p>&copy; 2026 Blackwood Barbearia. Todos os direitos reservados.</p>
     </footer>
 </body>
