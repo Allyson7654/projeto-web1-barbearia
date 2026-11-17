@@ -7,6 +7,8 @@
 
     <title>Blackwood Barbearia - Nossos Serviços</title>
 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <link rel="stylesheet" href="../css/servicos.css">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -22,18 +24,18 @@
 
 <body>
 
-    <header>
+    <header class="flex-col md:flex-row flex justify-between items-center absolute top-0 left-0 w-full py-5 px-[5%] z-10">
 
         <div class="logo">
-            <h1> <span>Blackwood</span> Barbearia</h1>
+            <h1 class="text-[1.5rem] font-bold text-[#b07d46]"> <span>Blackwood</span> Barbearia</h1>
         </div>
 
         <nav>
 
-            <ul>
-                <li><a href="inicio.html">Início</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="contatos.html">Contatos</a></li>
+            <ul class="flex gap-5 list-none">
+                <li><a href="inicio.html" class="text-[#f5f5f5] no-underline text-[1.1rem] transition-colors duration-300 hover:text-[#c99358]">Início</a></li>
+                <li><a href="servicos.html" class="ativo text-[#f5f5f5] no-underline text-[1.1rem] transition-colors duration-300 hover:text-[#c99358]">Serviços</a></li>
+                <li><a href="contatos.html" class="text-[#f5f5f5] no-underline text-[1.1rem] transition-colors duration-300 hover:text-[#c99358]">Contatos</a></li>
             </ul>
 
         </nav>
@@ -44,127 +46,127 @@
 
         <section>
 
-            <div class="inicio">
+            <div class="inicio bg-[url('../assets/banner.png')] rounded-lg h-[550px] bg-cover bg-center lg:bg-[position:65%_1%]">
 
-                <div class="texto">
+                <div class="texto pt-[100px] pl-[20px]">
 
-                    <h1>Nossos Serviços.</h1>
+                    <h1 class="text-white text-2xl font-bold mb-[10px]">Nossos Serviços.</h1>
 
-                    <h1 class="colorido">Estilos Feitos Pra Você.</h1>
+                    <h1 class="colorido text-[orange] text-2xl font-bold mb-[10px]">Estilos Feitos Pra Você.</h1>
 
-                    <h4>Cortes precisos e cuidados personalizados para valorizar seu estilo. <br>Saia daqui com
+                    <h4 class="text-white text-[1.125rem] mt-[20px] mb-[30px] font-normal leading-[1.6]">Cortes precisos e cuidados personalizados para valorizar seu estilo. <br>Saia daqui com
                         confiança.</h4>
 
-                    <a href="contatos.html" class="agendar">Agendar agora <i class="fa-regular fa-calendar"></i></a>
+                    <a href="contatos.html" class="agendar rounded-lg text-white bg-[orange] px-[20px] py-[10px] mt-[20px] no-underline inline-block hover:bg-[#c98a5d] hover:-translate-y-[4px] hover:shadow-[0_5px_15px_rgba(201,138,93,0.4)] transition-all duration-300">Agendar agora <i class="fa-regular fa-calendar text-[14px] ml-[5px]"></i></a>
 
                 </div>
 
             </div>
 
-            <div class="beneficios">
+            <div class="beneficios flex flex-col md:flex-row justify-around items-center gap-8 md:gap-0 bg-[rgb(8,8,8)] border border-[rgb(1,1,1)] rounded-[10px] p-[25px] m-[30px] text-[aliceblue]">
 
-                <div class="beneficio">
+                <div class="beneficio text-center w-full md:w-[25%] md:border-r md:border-r-[#333]">
 
-                    <i class="fa-solid fa-scissors"></i>
+                    <i class="fa-solid fa-scissors text-[25px] mb-[10px] text-[rgb(198,151,63)]"></i>
 
-                    <h3>Profissionais de Qualidade</h3>
+                    <h3 class="text-[15px] m-[5px] text-white">Profissionais de Qualidade</h3>
 
-                    <p>Habilitados e Certificados</p>
-
-                </div>
-
-                <div class="beneficio">
-
-                    <i class="fa-solid fa-box-open"></i>
-
-                    <h3>Produtos Premium</h3>
-
-                    <p>Produtos de Qualidade</p>
+                    <p class="text-[13px] m-0">Habilitados e Certificados</p>
 
                 </div>
 
-                <div class="beneficio">
+                <div class="beneficio text-center w-full md:w-[25%] md:border-r md:border-r-[#333]">
 
-                    <i class="fa-solid fa-shield-halved"></i>
+                    <i class="fa-solid fa-box-open text-[25px] mb-[10px] text-[rgb(198,151,63)]"></i>
 
-                    <h3>Higiênico e Seguro</h3>
+                    <h3 class="text-[15px] m-[5px] text-white">Produtos Premium</h3>
 
-                    <p>Limpo e Higienizado</p>
+                    <p class="text-[13px] m-0">Produtos de Qualidade</p>
 
                 </div>
 
-                <div class="beneficio">
+                <div class="beneficio text-center w-full md:w-[25%] md:border-r md:border-r-[#333]">
 
-                    <i class="fa-solid fa-spa"></i>
+                    <i class="fa-solid fa-shield-halved text-[25px] mb-[10px] text-[rgb(198,151,63)]"></i>
 
-                    <h3>Vibes Relaxantes</h3>
+                    <h3 class="text-[15px] m-[5px] text-white">Higiênico e Seguro</h3>
 
-                    <p>Conforto e Estilo</p>
+                    <p class="text-[13px] m-0">Limpo e Higienizado</p>
+
+                </div>
+
+                <div class="beneficio text-center w-full md:w-[25%] border-r-0">
+
+                    <i class="fa-solid fa-spa text-[25px] mb-[10px] text-[rgb(198,151,63)]"></i>
+
+                    <h3 class="text-[15px] m-[5px] text-white">Vibes Relaxantes</h3>
+
+                    <p class="text-[13px] m-0">Conforto e Estilo</p>
 
                 </div>
 
             </div>
 
-            <h2 class="mais">Mais</h2>
+            <h2 class="mais mt-[50px] text-[2rem] text-[rgb(224,171,72)]">Mais</h2>
 
-            <h2>Serviços Pensados Em <span>VOCÊ</span></h2>
+            <h2 class="text-white text-[1.75rem] font-bold">Serviços Pensados Em <span>VOCÊ</span></h2>
 
 
 
-            <div class="cards">
+            <div class="cards flex flex-wrap justify-center gap-[30px] mt-[30px] text-white">
 
-                <div class="card">
+                <div class="card w-full max-w-[300px] lg:max-w-[250px] overflow-hidden bg-[rgb(8,8,8)] rounded-[16px] text-center h-[500px]">
 
-                    <img src="../assets/corte.png" alt="barbeiro cortando cabelo de cliente">
+                    <img src="../assets/corte.png" alt="barbeiro cortando cabelo de cliente" class="w-full h-[300px] object-cover block rounded-lg">
 
-                    <h3>Corte de Cabelo</h3>
+                    <h3 class="mt-[20px] mb-[15px] font-bold">Corte de Cabelo</h3>
 
-                    <p>Cortes clássicos ou modernos, feitos sob medida para o seu estilo.</p>
+                    <p class="mb-[15px]">Cortes clássicos ou modernos, feitos sob medida para o seu estilo.</p>
 
-                    <p class="preco">
-                        <span>A partir de</span><small> R$ 45</small>
+                    <p class="preco mt-[40px] text-[orange] text-[20px] font-bold">
+                        <span class="text-[14px]">A partir de</span><small class="text-[20px]"> R$ 45</small>
                     </p>
 
                 </div>
 
-                <div class="card">
+                <div class="card w-full max-w-[300px] lg:max-w-[250px] overflow-hidden bg-[rgb(8,8,8)] rounded-[16px] text-center h-[500px]">
 
-                    <img src="../assets/barbas.png" alt="barbeiro aparando barba de cliente">
+                    <img src="../assets/barbas.png" alt="barbeiro aparando barba de cliente" class="w-full h-[300px] object-cover block rounded-lg">
 
-                    <h3>Aparar a Barba</h3>
+                    <h3 class="mt-[20px] mb-[15px] font-bold">Aparar a Barba</h3>
 
-                    <p>Modele, apare e defina sua barba.</p>
+                    <p class="mb-[15px]">Modele, apare e defina sua barba.</p>
 
-                    <p class="preco">
-                        <span>A partir de</span><small> R$ 20</small>
+                    <p class="preco mt-[40px] text-[orange] text-[20px] font-bold">
+                        <span class="text-[14px]">A partir de</span><small class="text-[20px]"> R$ 20</small>
                     </p>
 
                 </div>
 
-                <div class="card">
+                <div class="card w-full max-w-[300px] lg:max-w-[250px] overflow-hidden bg-[rgb(8,8,8)] rounded-[16px] text-center h-[500px]">
 
-                    <img src="../assets/toalha.png" alt="cliente com toalha quente no rosto">
+                    <img src="../assets/toalha.png" alt="cliente com toalha quente no rosto" class="w-full h-[300px] object-cover block rounded-lg">
 
-                    <h3>Barbear com Toalha Quente</h3>
+                    <h3 class="mt-[20px] mb-[15px] font-bold">Barbear com Toalha Quente</h3>
 
-                    <p>Barbear relaxante com cuidado premium.</p>
+                    <p class="mb-[15px]">Barbear relaxante com cuidado premium.</p>
 
-                    <p class="preco">
-                        <span>A partir de</span><small> R$ 25</small>
+                    <p class="preco mt-[40px] font-bold text-[orange] text-[20px]">
+                        <span class="text-[14px]">A partir de</span><small class="text-[20px]"> R$ 25</small>
                     </p>
 
                 </div>
 
-                <div class="card">
+                <div class="card w-full max-w-[300px] lg:max-w-[250px] overflow-hidden bg-[rgb(8,8,8)] rounded-[16px] text-center h-[500px]">
 
-                    <img src="../assets/corteebarba.png" alt="Corte de cabelo mais barba">
+                    <img src="../assets/corteebarba.png" alt="Corte de cabelo mais barba" class="w-full h-[300px] object-cover block rounded-lg">
 
-                    <h3>Cabelo & Barba</h3>
+                    <h3 class="mt-[20px] mb-[15px] font-bold">Cabelo & Barba</h3>
 
-                    <p>A combinação perfeita para um visual completo.</p>
+                    <p class="mb-[15px]">A combinação perfeita para um visual completo.</p>
 
-                    <p class="preco">
-                        <span>A partir de</span><small> R$ 60</small>
+                    <p class="preco mt-[40px] font-bold text-[orange] text-[20px]">
+                        <span class="text-[14px]">A partir de</span><small class="text-[20px]"> R$ 60</small>
                     </p>
 
                 </div>
@@ -175,8 +177,8 @@
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Blackwood Barbearia. Todos os direitos reservados.</p>
+    <footer class="bg-[#0e0e0e] text-[#ccc] text-center py-[30px] px-[20px] border-t border-t-[#c98a5d] text-[14px] mt-[50px]">
+        <p >&copy; 2026 Blackwood Barbearia. Todos os direitos reservados.</p>
     </footer>
 
 </body>
