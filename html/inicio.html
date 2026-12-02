@@ -19,13 +19,12 @@
 
     <header class="absolute top-0 left-0 w-full z-50 text-lg md:text-2xl bg-black/60 border-b border-white/10 transition-all duration-300 hover:bg-black/70">       
         <div class="max-w-7xl mx-auto px-6 py-3 flex flex-col md:flex-row md:justify-between items-center gap-2">
-            <div class=" w-full md:w-auto flex justify-between items-center">
+            <div class=" w-full md:w-auto flex items-center gap-4">
                 <h1 class="text-white text-2xl font-bold hover:text-amber-500 transition duration-300"> <span class="text-amber-500">Blackwood</span> Barbearia</h1>
                 <button class="md:hidden text-white text-3xl hover:text-amber-500 transition duration-300 active:text-amber-500 active:scale-90 cursor-pointer" id="menu-toggle">
                     <span class="material-icons">menu</span>
                 </button>
-                
-           
+                <button id="btn-tema" class="bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold px-3 py-2 rounded-md transition duration-300 cursor-pointer">Modo Claro</button>           
             </div>
             <nav class="text-white flex-col hidden md:block" id="menu-nav">
                 <ul class="flex  md:flex-row space-x-6 mt-2 md:mt-0 md:space-y-0  gap-2 md:space-x-6 ">
@@ -58,7 +57,7 @@
             class="min-h-screen w-full  bg-cover bg-no-repeat bg-center flex flex-col items-left justify-center px-4">
              <div class="w-full max-w-7xl mx-auto px-6">    
                 <div class="bg-black/30 md:max-w-3xl lg:max-w-4xl flex flex-col border rounded-xl w-full shadow-lg shadow/20 p-4 md:p-8 lg:p-10 hover:bg-black/70 transition duration-300">
-                    <span class="material-icons text-amber-500">content_cut</span>
+                    <span class="material-icons text-amber-500 " >content_cut</span>
                     <h1 class="text-white text-2xl md:text-3xl lg:text-4xl font-bold p-1 mb-2">TRADIÇÃO E PERSONALIDADE</h1>
                     <h2 class="text-sm md:text-base lg:text-lg font-medium mb-4 text-amber-500">A Essência Blackwood</h2>
                     <p class="text-white text-sm md:text-base lg:text-lg text-stone-300 leading-relaxed ">Mais do que um corte, um ritual. Na Blackwood, a tradição da barbearia clássica encontra um olhar
@@ -75,9 +74,15 @@
             <div class="w-full max-w-7xl mx-auto px-6">  
             
                 <div class="grid grid-cols-1 md:grid-cols-3  gap-6 p-6 w-full max-w-6xl mx-auto" id="diferenciais">
-                     
-                    </div>
                 </div>
+
+                <form id="form-vip" class="w-full max-w-md mx-auto mt-10 bg-stone-900/90 border border-white/10  text-white focus:outline-none focus:border-amber-500">
+                    <input type = "text" id = "email-vip" placeholder = "Digite seu e-mail" class="w-full p-3 rounded-md bg-stone border border-white/10 text-white focus:outline-none focus:border-amber-500">
+                    <input type = "password" id = "senha-vip" placeholder = "Digite sua senha (min 6 caracteres)" class="w-full p-3 rounded-md bg-stone-800 border border-white/10 text-white focus:outline-none focus:border-amber-500">
+                    <button type = "submit" id = "btn-vip " class="w-full bg-amber-500 text-white py-3  rounded-md hover:bg-amber-600 transition duration-300 cursor-pointer">Entrar no Clube Vip </button>
+                    <ul id = "erros-vip" class="text-red-400 text-sm list-disc list-inside space-y-1"></ul>
+                    <p id = "sucesso-vip" class="text-emerald-400 text-sm font-semibold"></p>
+                </form>
             </div>
         </section>
 
