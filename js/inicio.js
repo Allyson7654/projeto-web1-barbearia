@@ -7,7 +7,7 @@ botao.addEventListener("click", function() {
 
 const diferenciais = [
     {icone: "content_cut", titulo: "Cortes Profissionais", descricao: "Nossos barbeiros são altamente qualificados e oferecem cortes de cabelo modernos e clássicos."},
-    {icone: "face", titulo: "Barba Impecável", descricao: "Especialistas em cuidados com a barba, garantindo um visual limpo e bem definido."},
+    {icone: "face_retouching_natural", titulo: "Barba Impecável", descricao: "Especialistas em cuidados com a barba, garantindo um visual limpo e bem definido."},
     {icone: "workspace_premium", titulo: "Clube Blackwood VIP", descricao: "3 Cortes no mês, prioridade no agendamento e bebidas cortesia todo mês."}
 ];
 
@@ -16,7 +16,7 @@ const diferenciais = [
         const card = document.createElement("div");
         card.classList.add("bg-stone-900", "text-white", "p-6", "rounded-lg", "shadow-md", "transition-transform", "duration-300", "hover:scale-105");
         card.innerHTML = `
-            <span class="material-icons text-4xl mb-4">${diferencial.icone}</span>
+            <span class="material-icons text-amber-500 text-4xl mb-4">${diferencial.icone}</span>
             <h3 class="text-xl font-semibold mb-2">${diferencial.titulo}</h3>
             <p>${diferencial.descricao}</p>
         `;
@@ -56,16 +56,16 @@ const corpo = document.querySelector("body");
 btnTema.addEventListener("click", function () {
     corpo.classList.toggle("modo-claro");
 
-    const caixas = document.querySelectorAll("header, footer, main section:nth-of-type(2) > div, #diferenciais > div, #form-vip");
+    const caixas = document.querySelectorAll("header, footer, #card-essencia, #diferenciais > div, #form-vip");
     for (const caixa of caixas) {
-        if (corpo.classList.contains("modo-claro")) {
-            caixa.classList.remove("bg-stone-900", "bg-stone-900/90", "hover:bg-black/90");
-            caixa.classList.add("bg-white", "hover:bg-stone-200");
-        } else {
-            caixa.classList.remove("bg-white", "hover:bg-stone-200");
-            caixa.classList.add("bg-stone-900", "hover:bg-black/90");
-        }
+    if (corpo.classList.contains("modo-claro")) {
+        caixa.classList.remove("bg-stone-900", "bg-stone-900/90", "bg-stone-900/80", "bg-black/70", "hover:bg-black/90");
+        caixa.classList.add("bg-white", "hover:bg-stone-200");
+    } else {
+        caixa.classList.remove("bg-white", "hover:bg-stone-200");
+        caixa.classList.add("bg-stone-900", "hover:bg-black/90");
     }
+}
 
     const textos = document.querySelectorAll("header a, header h1, header span, footer p, main section:nth-of-type(2) h1, main section:nth-of-type(2) p, #diferenciais h3, #diferenciais p, #diferenciais span");
     for (const texto of textos) {
